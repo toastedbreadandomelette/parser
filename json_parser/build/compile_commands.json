@@ -1,0 +1,27 @@
+[
+{
+  "directory": "/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/build",
+  "command": "/usr/bin/gcc   -O3 -mavx -mfma -march=native -g -std=gnu11 -o CMakeFiles/parser.dir/main.c.o -c /home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/main.c",
+  "file": "/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/main.c"
+},
+{
+  "directory": "/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/build",
+  "command": "/usr/bin/gcc  -I/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/include -O3 -mavx -mfma -march=native -g -std=gnu11 -o CMakeFiles/arena_test.dir/tests/test_arena.c.o -c /home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/tests/test_arena.c",
+  "file": "/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/tests/test_arena.c"
+},
+{
+  "directory": "/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/build",
+  "command": "/usr/bin/gcc  -I/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/include -O3 -mavx -mfma -march=native -g -std=gnu11 -o CMakeFiles/vec_test.dir/tests/test_vec.c.o -c /home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/tests/test_vec.c",
+  "file": "/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/tests/test_vec.c"
+},
+{
+  "directory": "/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/build",
+  "command": "/usr/bin/gcc  -I/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/include -O3 -mavx -mfma -march=native -g -std=gnu11 -o CMakeFiles/json_test.dir/tests/test_json.c.o -c /home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/tests/test_json.c",
+  "file": "/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/tests/test_json.c"
+},
+{
+  "directory": "/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/build",
+  "command": "/usr/bin/gcc  -I/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/include -O3 -mavx -mfma -march=native -g -std=gnu11 -o CMakeFiles/json_test2.dir/tests/test_json2.c.o -c /home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/tests/test_json2.c",
+  "file": "/home/ashishdaulatabad/Workspace/Workspace/github/playground/parser/json_parser/tests/test_json2.c"
+}
+]

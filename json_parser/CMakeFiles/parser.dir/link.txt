@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -mavx -mfma -march=native CMakeFiles/parser.dir/main.c.o -o parser 

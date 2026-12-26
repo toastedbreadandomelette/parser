@@ -1,0 +1,1 @@
+/usr/bin/gcc -O3 -mavx -mfma -march=native -g CMakeFiles/nd_array.dir/main.c.o -o nd_array 

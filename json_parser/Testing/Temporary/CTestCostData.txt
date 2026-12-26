@@ -1,0 +1,6 @@
+arena_test 42 5.28761e-05
+dyn_array_test 27 2.66346e-05
+json_test 19 0.000419367
+vec_test 4 0.00052116
+json_test2 1 0.00166918
+---
