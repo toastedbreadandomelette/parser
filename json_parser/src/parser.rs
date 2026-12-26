@@ -20,7 +20,7 @@ pub struct Parser {
     /// Raw pointer for the actual input
     container: *const u8,
     /// For parsing the file, counting offset
-    offset: usize,
+    pub offset: usize,
     /// Current line: measured by counting \n in the files
     curr_line: usize,
     /// Column number: to encounter error
@@ -63,7 +63,7 @@ macro_rules! equals_in {
 impl Parser {
     /// Creates a new JSON parser.
     #[inline(always)]
-    fn new(str_stream: &str) -> Self {
+    pub fn new(str_stream: &str) -> Self {
         Self {
             container: str_stream.as_ptr(),
             offset: 0,
@@ -219,6 +219,10 @@ impl Parser {
                         Some(b'r') => final_string.push('\r'),
                         Some(b't') => final_string.push('\t'),
                         Some(b'n') => final_string.push('\n'),
+                        Some(b'u') => {
+                            final_string.push('\\');
+                            final_string.push('u');
+                        }
                         None => {
                             return Err(
                                 Error::Parsing(ParseError::EndOfBuffer).into()
