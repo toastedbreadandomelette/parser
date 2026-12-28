@@ -1,1 +1,0 @@
-/usr/bin/gcc -O3 -mavx -mfma -march=native -g CMakeFiles/arena_test.dir/tests/test_arena.c.o -o arena_test 

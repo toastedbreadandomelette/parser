@@ -1,1 +1,0 @@
-/usr/bin/gcc -O3 -mavx -mfma -march=native -g CMakeFiles/json_test2.dir/tests/test_json2.c.o -o json_test2 

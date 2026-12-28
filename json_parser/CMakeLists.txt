@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.13)
 
 project(nd_array)
 set(CMAKE_C_STANDARD 11)
-set(CMAKE_C_FLAGS "-O3 -mavx -mfma -march=native")
+set(CMAKE_C_FLAGS "-O3")
 
 file(GLOB SOURCES "main.c")
 
