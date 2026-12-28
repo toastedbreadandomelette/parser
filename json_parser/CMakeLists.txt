@@ -22,7 +22,6 @@ add_executable(json_test tests/test_json.c)
 target_include_directories(json_test PRIVATE include)
 add_test(NAME json_test COMMAND json_test)
 
-
 add_executable(json_test2 tests/test_json2.c)
 target_include_directories(json_test2 PRIVATE include)
 add_test(NAME json_test2 COMMAND json_test2)
