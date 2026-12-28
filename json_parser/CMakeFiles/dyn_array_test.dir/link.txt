@@ -1,1 +1,0 @@
-/usr/bin/cc -O3 -mavx -mfma -march=native CMakeFiles/dyn_array_test.dir/tests/test_dyn_array.c.o -o dyn_array_test 
